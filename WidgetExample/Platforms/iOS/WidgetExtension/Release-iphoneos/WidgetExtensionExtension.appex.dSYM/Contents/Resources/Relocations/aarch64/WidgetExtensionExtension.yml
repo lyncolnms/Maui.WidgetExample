@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/lyncolnmauricio/Documents/Projects/SWIFT/WidgetExample/XReleases/Release-iphoneos/WidgetExtensionExtension.appex/WidgetExtensionExtension'
+relocations:     []
+...
